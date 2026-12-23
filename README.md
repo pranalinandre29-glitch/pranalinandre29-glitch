@@ -22,12 +22,11 @@ I have a strong foundation in Digital Electronics, Verilog HDL, digital logic de
 
 I enjoy designing digital systems, developing RTL modules, writing testbenches, analyzing waveforms, and learning VLSI design methodologies.
 
-- 🎯 Career Goal: VLSI Design Engineer
-- 💻 Focus Area: Front-End VLSI Design & RTL Development
-- 📚 VLSI Training: Maven Silicon
+- 🎯 Career Objective: RTL Design Engineer
+- 💻 Specialization: Front-End VLSI Design & Verification
+- 📚 Training: Advanced VLSI Design & Verification – Maven Silicon
 - 🔧 Technical Interests: Verilog HDL, Digital Design, FSM Design
-- 📍 Location: Ichalkaranji, Maharashtra, India
-
+- 📍 Location: Bengaluru, Karnataka, India
 ---
 
 ## ⚙️ Technical Skills
@@ -36,44 +35,58 @@ I enjoy designing digital systems, developing RTL modules, writing testbenches, 
 
 <p>
 <img src="https://img.shields.io/badge/Verilog-HDL-blue?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/C-C%2B%2B-00599C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/>
+<img src="https://img.shields.io/badge/SystemVerilog-SV-087E8B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/C-Programming-00599C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/TCL-Scripting-2C5A7A?style=for-the-badge"/>
 </p>
 
 ### Digital Design & RTL Development
 
 - Digital Logic Design
-- RTL Design
-- FSM Design
-- Combinational Circuit Design
-- Sequential Circuit Design
-- Digital Electronics
+- Combinational and Sequential Circuits
+- FSM Design (Moore and Mealy)
+- Synthesizable RTL Development
+- Memory and FIFO Design
+- IP Development
 
 ### Functional Verification
 
 - Testbench Development
-- Functional Simulation
-- Waveform Debugging
-- RTL Simulation and Analysis
+- Functional Verification
+- Code Coverage Analysis
+- Simulation and Waveform Debugging
+- RTL Debugging
+- Directed Testbench Development
+
+### ASIC Design Flow
+
+- RTL Linting
+- Logic Synthesis
+- Static Timing Analysis (STA)
+- RTL-to-GDSII Flow Fundamentals
 
 ### EDA & Design Tools
 
 <p>
 <img src="https://img.shields.io/badge/Xilinx-Vivado-E01F27?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/ModelSim-Simulation-0077B6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Synopsys-Design%20Compiler-663399?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/VC%20SpyGlass-RTL%20Lint-5A189A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Synopsys-VCS-663399?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Icarus%20Verilog-Simulation-164E72?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GTKWave-Waveform%20Analysis-087E8B?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/MATLAB-Tool-0076A8?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Proteus-Design-087E8B?style=for-the-badge"/>
 </p>
 
 ### Protocols & Interfaces
 
-`UART` | `I2C`
+`AMBA APB` | `SPI` | `UART` | `I2C`
 
 ### Development Environment
 
 <p>
-<img src="https://skillicons.dev/icons?i=linux,git,github,vscode,python"/>
+<img src="https://skillicons.dev/icons?i=linux,git,github,vscode,synopys,modelSim,QuestaSim"/>
 </p>
 
 ---
@@ -205,7 +218,7 @@ Training areas:
 </a>
 
 <p><b>Email:</b> pranalinandre9@gmail.com</p>
-<p><b>Location:</b> Ichalkaranji, Maharashtra, India</p>
+<p><b>Location:</b> Bengaluru, Karnataka, India</p>
 
 </div>
 
