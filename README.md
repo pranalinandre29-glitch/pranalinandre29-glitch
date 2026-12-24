@@ -1,210 +1,157 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:081526,50:123B5D,100:00D4FF&height=190&section=header&text=PRANALI%20NANDRE&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=FRONT-END%20VLSI%20%7C%20RTL%20DESIGN%20%7C%20FUNCTIONAL%20VERIFICATION&descAlignY=60&descSize=12" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0F172A,100:0891B2&height=220&section=header&text=PRANALI%20NANDRE&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=VLSI%20DESIGN%20%7C%20RTL%20DEVELOPMENT%20%7C%20FUNCTIONAL%20VERIFICATION&descSize=14&descAlignY=58&animation=fadeIn" width="100%" />
 
-### Electronics & Telecommunication Engineer
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=Electronics+%26+Telecommunication+Engineer;Front-End+VLSI+Design+Enthusiast;RTL+Design+%7C+SystemVerilog+%7C+Verification;Building+Reliable+Digital+Designs" />
 
-**Front-End VLSI Design | RTL Development | Functional Verification**
+<br/>
 
-<p>
-<img src="https://img.shields.io/badge/RTL-DESIGN-00D4FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/VLSI-ENGINEERING-123B5D?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DIGITAL-DESIGN-087E8B?style=for-the-badge"/>
-</p>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=800&color=00D4FF&center=true&vCenter=true&width=750&lines=Verilog+HDL+%7C+SystemVerilog;Front-End+VLSI+Design;RTL+Development+%7C+Digital+Design;Functional+Verification+%7C+ASIC+Flow"/>
-
-<p>
-<a href="https://github.com/pranalinandre29-glitch">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-<a href="mailto:pranalinandre9@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-</p>
+<img src="https://img.shields.io/badge/FOCUS-FRONT--END%20VLSI-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DOMAIN-RTL%20DESIGN-1D4ED8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/VERIFICATION-SYSTEMVERILOG-0F766E?style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 👩‍💻 Professional Summary
+## Professional Profile
 
-Electronics and Telecommunication Engineering professional focused on **Front-End VLSI Design, RTL Development, and Functional Verification**. Knowledge of Verilog HDL, SystemVerilog, digital logic design, FSM implementation, and simulation-based verification. Hands-on project experience in developing modular RTL designs, creating testbenches, analyzing simulation waveforms, and performing RTL linting and synthesis using industry-standard EDA tools.
+Electronics and Telecommunication Engineering student focused on **Front-End VLSI Design, RTL Development, and Functional Verification**.
 
-- **Engineering Domain:** Electronics & Telecommunication
-- **Specialization:** Front-End VLSI Design
-- **Core Focus:** RTL Design and Functional Verification
-- **Professional Training:** Advanced VLSI Design & Verification – Maven Silicon
-- **Location:** Bengaluru, Karnataka, India
+Interested in developing digital hardware using Verilog and SystemVerilog, understanding RTL architecture, writing simulation testbenches, and improving design quality through verification and lint analysis.
 
----
+Currently strengthening my knowledge of digital design concepts, ASIC design flow, RTL coding practices, and functional verification methodologies.
 
-## ⚙️ Technical Skills
+## Technical Skills
 
-### Hardware Description Languages
-
-<p>
-<img src="https://img.shields.io/badge/Verilog-HDL-00599C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SystemVerilog-SV-087E8B?style=for-the-badge"/>
-</p>
-
-### Programming & Scripting
-
-<p>
-<img src="https://img.shields.io/badge/C-Programming-00599C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/TCL-Scripting-2C5A7A?style=for-the-badge"/>
-</p>
-
-### Digital Design & RTL Development
-
-- Digital Logic Design
-- Combinational and Sequential Circuits
-- FSM Design – Moore and Mealy
-- Synthesizable RTL Development
-- Counters, Registers and Shift Registers
-- Memory and FIFO Design
-- Digital IP Development
-
-### Functional Verification
-
-- Testbench Development
-- Directed Testbench Development
-- Functional Simulation
-- Code Coverage Analysis
-- Simulation and Waveform Analysis
-- RTL Debugging
-
-### ASIC Design Flow
-
-- RTL Design and Linting
-- Logic Synthesis
-- Static Timing Analysis Fundamentals
-- RTL-to-GDSII Flow Fundamentals
-
-### EDA & Design Tools
-
-<p>
-<img src="https://img.shields.io/badge/ModelSim-Simulation-0077B6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Synopsys-Design%20Compiler-663399?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/VC%20SpyGlass-RTL%20Lint-5A189A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Synopsys-VCS-663399?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Xilinx-Vivado-E01F27?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/GTKWave-Waveform%20Analysis-087E8B?style=for-the-badge"/>
-</p>
-
-### Protocols & Interfaces
-
-`AMBA APB` | `SPI` | `UART` | `I2C`
-
-### Development Environment
-
-<p>
-<img src="https://skillicons.dev/icons?i=linux,git,github,vscode"/>
-</p>
-
----
-
-## 🔬 Featured Projects
-
-### 01. APB-Based SPI Master IP Core
-
-<sub>FRONT-END VLSI DESIGN | RTL DEVELOPMENT | FUNCTIONAL VERIFICATION</sub>
-
-**Technologies:** Verilog HDL | ModelSim | Synopsys Design Compiler | VC SpyGlass
-
-Developed a modular SPI Master IP core integrated with an APB-based register interface for configurable serial communication.
-
-**Key Features**
-
-- APB-based register configuration.
-- Programmable baud-rate generation.
-- SPI clock polarity and phase configuration.
-- Support for all four SPI modes.
-- MSB-first and LSB-first data transmission.
-- Slave selection and serial data shifting.
-- RTL simulation and waveform analysis.
-- RTL lint analysis and synthesis.
-
-**RTL Architecture**
-
-| Module | Description |
+| Domain | Skills |
 |---|---|
-| APB Slave | APB register interface |
-| SPI Master | SPI control and communication |
-| Baud Generator | Programmable clock generation |
-| Shift Register | Serial data shifting |
-| Slave Select | Slave selection control |
+| **HDL** | Verilog, SystemVerilog |
+| **Digital Design** | Combinational Logic, Sequential Logic, FSM, Counters, Multiplexers, Registers |
+| **RTL Design** | RTL Coding, Modular Design, Design Debugging |
+| **Verification** | Testbench Development, Stimulus Generation, Functional Coverage, Code Coverage |
+| **EDA Tools** | Synopsys Design Compiler, VC SpyGlass, ModelSim |
+| **Protocols** | APB, SPI |
+| **Programming & Tools** | C, TCL, Linux, Git, GitHub |
 
-**Design & Verification Activities**
+## VLSI Design Workflow
 
-- Modular RTL development.
-- Testbench creation and simulation.
-- Functional behavior verification.
-- Waveform analysis and debugging.
-- RTL linting and synthesis.
+<div align="center">
 
-**Repository:** [APB-Based SPI Master IP Core](https://github.com/pranalinandre29-glitch/APB-Based-SPI-Master-IP-Core)
+<img src="https://img.shields.io/badge/01-Digital%20Design-0F766E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/02-RTL%20Coding-155E75?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/03-Simulation-1D4ED8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/04-Verification-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/05-Lint%20Analysis-9D174D?style=for-the-badge"/>
+
+</div>
+
+## Featured Projects
+
+### 1. APB-Based SPI Master IP Core
+
+**Project focus:** RTL Design of an SPI Master with APB interface.
+
+- Developed modular RTL blocks for the APB-based SPI Master IP.
+- Worked with SPI communication and APB interface concepts.
+- Implemented separate design modules for control, baud generation, shifting, and slave selection.
+- Worked on simulation and design analysis.
+
+**Technologies:** Verilog HDL | APB | SPI | RTL Design
+
+[View Project on GitHub](https://github.com/pranalinandre29-glitch/APB-Based-SPI-Master-IP-Core)
+
+### 2. ARM Microcontroller Project
+
+**Project focus:** ARM Microcontroller-based development.
+
+- Add a short description of your actual project implementation here.
+- Include the microcontroller, interfaces, and tools you used.
+
+**Technologies:** ARM Microcontroller | Embedded C
+
+[Add your ARM project repository link here]
+
+## Tools & Technologies
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,c" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Verilog-HDL-1A365D?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/SystemVerilog-HDL-164E63?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Synopsys-Design%20Compiler-312E81?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/VC%20SpyGlass-Lint%20Analysis-581C87?style=for-the-badge"/>
+
+</div>
+
+## Education & Training
+
+**B.Tech – Electronics & Telecommunication Engineering**  
+DKTE Society's Textile and Engineering Institute, Ichalkaranji
+
+**Advanced VLSI Design & Verification Training**  
+Maven Silicon
+
+## Certifications & Achievements
+
+- ARM Microcontroller Training – Sunbeam
+- UAS Drone Bootcamp – C-DAC
+- Wadhwani JobReady
+- VLSI SoC Design – Maven Silicon
+- VLSI for Beginners – NIELIT Calicut
+- Government Design Patent – Controlled Fertilizer Dispenser Device
+- Finalist – Vishwakarma Awards, Smart Mobility Prototype
+
+## GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=pranalinandre29-glitch&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranalinandre29-glitch&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="42%"/>
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=pranalinandre29-glitch&theme=tokyonight&hide_border=true" width="70%"/>
+
+</div>
+
+## Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=pranalinandre29-glitch&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+
+</div>
+
+## Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/pranalinandre29-glitch">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="mailto:pranalinandre9@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+📍 Bengaluru, Karnataka, India
+
+</div>
 
 ---
 
-### 02. ARM Microcontroller Project
+<div align="center">
 
-<sub>EMBEDDED SYSTEMS | ARM MICROCONTROLLER</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,100:020617&height=120&section=footer&animation=fadeIn"/>
 
-**Technologies:** Add the actual programming language, microcontroller and development tools used.
+**THINK • DESIGN • DEVELOP • VERIFY**
 
-**Project Overview**
+*Building my journey in VLSI, one design at a time.*
 
-Add the actual project objective and a short explanation of its implementation, hardware interfacing, and working principle.
-
-**Technical Areas**
-
-- ARM Microcontroller Architecture
-- Embedded Programming
-- Peripheral Interfacing
-- Hardware and Software Integration
-
-**Repository:** [View ARM Project](YOUR_ARM_REPOSITORY_LINK)
-
----
-
-## 🎓 Education
-
-**Bachelor of Technology – Electronics & Telecommunication Engineering**
-
-DKTE Society's Textile and Engineering Institute, Ichalkaranji, Maharashtra
-
-**Expected Graduation:** May 2027
-
-**Relevant Coursework**
-
-- Digital Electronics
-- VLSI Design
-- Embedded Systems
-- Microcontrollers
-- Communication Systems
-
----
-
-## 📘 Professional VLSI Training
-
-### Advanced VLSI Design & Verification
-
-**Maven Silicon | 2026**
-
-**Training Areas**
-
-- Digital Design Fundamentals
-- Verilog HDL
-- SystemVerilog
-- RTL Coding
-- FSM Design
-- Simulation-Based Functional Verification
-- ASIC Design Flow Fundamentals
-
----
-
-## 📜 Certifications & Training
-
-- **ARM Microcontroller Training** — Sunbeam Institute of Technology (Dec 2025 – Jan 2026)
-- **UAS Drone Bootcamp**
+</div>
