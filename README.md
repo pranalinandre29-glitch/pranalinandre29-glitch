@@ -77,52 +77,68 @@ flowchart LR
 
 ## GITHUB ANALYTICS
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=pranalinandre29-glitch&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=pranalinandre29-glitch\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" width="48%" alt="GitHub Profile Statistics"/>
+<img src="https://github-readme-stats.vercel.app/api?username=pranalinandre29-glitch&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" width="48%" alt="GitHub Profile Statistics"/>
 
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=pranalinandre29-glitch&layout=compact&theme=tokyonight&hide_border=true&langs_count=10](https://github-readme-stats.vercel.app/api/top-langs/?username=pranalinandre29-glitch\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=10)" width="42%" alt="Most Used Languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranalinandre29-glitch&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" width="42%" alt="Most Used Languages"/>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://streak-stats.demolab.com?user=pranalinandre29-glitch&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=pranalinandre29-glitch\&theme=tokyonight\&hide_border=true)" width="70%" alt="GitHub Contribution Streak"/>
+<img src="https://streak-stats.demolab.com?user=pranalinandre29-glitch&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Contribution Streak"/>
 
-\</div>
+</div>
 
 ---
 
 ## ENGINEERING ACTIVITY
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=pranalinandre29-glitch&bg_color=0d1117&color=22d3ee&line=0891b2&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=pranalinandre29-glitch\&bg_color=0d1117\&color=22d3ee\&line=0891b2\&point=ffffff\&area=true\&hide_border=true)" width="100%" alt="GitHub Contribution Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=pranalinandre29-glitch&bg_color=0d1117&color=22d3ee&line=0891b2&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Contribution Graph"/>
 
-\</div>
-
-## AREAS OF INTEREST
-
-\<div align="center">
-
-\<img src="[https://img.shields.io/badge/01-RTL%20DESIGN-164E63?style=for-the-badge](https://img.shields.io/badge/01-RTL%20DESIGN-164E63?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/02-DIGITAL%20DESIGN-1D4ED8?style=for-the-badge](https://img.shields.io/badge/02-DIGITAL%20DESIGN-1D4ED8?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/03-FUNCTIONAL%20VERIFICATION-6D28D9?style=for-the-badge](https://img.shields.io/badge/03-FUNCTIONAL%20VERIFICATION-6D28D9?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/04-ASIC%20DESIGN%20FLOW-0F766E?style=for-the-badge](https://img.shields.io/badge/04-ASIC%20DESIGN%20FLOW-0F766E?style=for-the-badge)"/>
-
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+## AREAS OF INTEREST
 
-\<a href="[https://github.com/pranalinandre29-glitch](https://github.com/pranalinandre29-glitch)"> \<img src="[https://img.shields.io/badge/EXPLORE%20GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Profile"/> \</a>
+<div align="center">
 
-\<a href="mailto\:pranalinandre9\@gmail.com"> \<img src="[https://img.shields.io/badge/CONTACT%20ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/CONTACT%20ME-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/> \</a>
+<img src="https://img.shields.io/badge/01-RTL%20DESIGN-164E63?style=for-the-badge" alt="RTL Design"/>
 
-\<br/>\<br/>
+<img src="https://img.shields.io/badge/02-DIGITAL%20DESIGN-1D4ED8?style=for-the-badge" alt="Digital Design"/>
+
+<img src="https://img.shields.io/badge/03-FUNCTIONAL%20VERIFICATION-6D28D9?style=for-the-badge" alt="Functional Verification"/>
+
+<img src="https://img.shields.io/badge/04-ASIC%20DESIGN%20FLOW-0F766E?style=for-the-badge" alt="ASIC Design Flow"/>
+
+</div>
+
+---
+
+## CONNECT
+
+<div align="center">
+
+<a href="https://github.com/pranalinandre29-glitch">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
+</a>
+
+<a href="mailto:pranalinandre9@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<br/><br/>
 
 **RTL DESIGN | DIGITAL SYSTEMS | FUNCTIONAL VERIFICATION**
 
 *Think. Design. Develop. Verify.*
 
-\<br/>
+<br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:082F49,100:020617&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:06B6D4,50:082F49,100:020617\&height=130\&section=footer)" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:082F49,100:020617&height=130&section=footer" width="100%" alt="Footer"/>
 
-\</div>
+</div>
+
+
