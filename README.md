@@ -95,11 +95,13 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=pranalinandre29-glitch&bg_color=0d1117&color=22d3ee&line=0891b2&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Contribution Graph"/>
+<img src="https://github-readme-stats.vercel.app/api?username=pranalinandre29-glitch&show_icons=true&hide_border=true&theme=tokyonight" width="90%" alt="GitHub Activity"/>
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=pranalinandre29-glitch&theme=tokyonight&hide_border=true" width="90%" alt="Contribution Streak"/>
 
 </div>
-
----
 
 ## AREAS OF INTEREST
 
