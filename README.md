@@ -75,31 +75,12 @@ flowchart LR
 
 <a href="https://github.com/pranalinandre29-glitch/APB-Based-SPI-Master-IP-Core">View APB-Based SPI Master IP Core Repository</a>
 
-## GITHUB ANALYTICS
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=pranalinandre29-glitch&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" width="48%" alt="GitHub Profile Statistics"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranalinandre29-glitch&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" width="42%" alt="Most Used Languages"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=pranalinandre29-glitch&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Contribution Streak"/>
-
-</div>
-
----
 
 ## ENGINEERING ACTIVITY
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=pranalinandre29-glitch&show_icons=true&hide_border=true&theme=tokyonight" width="90%" alt="GitHub Activity"/>
-
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=pranalinandre29-glitch&theme=tokyonight&hide_border=true" width="90%" alt="Contribution Streak"/>
+<img src="https://streak-stats.demolab.com?user=pranalinandre29-glitch&theme=tokyonight&hide_border=true" width="70%" alt="Contribution Streak"/>
 
 </div>
 
