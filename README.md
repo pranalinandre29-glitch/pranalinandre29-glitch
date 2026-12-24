@@ -2,7 +2,7 @@
 
 \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:081526,50:123B5D,100:00D4FF&height=210&section=header&text=PRANALI%20NANDRE&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=FRONT-END%20VLSI%20%7C%20RTL%20DESIGN%20%7C%20FUNCTIONAL%20VERIFICATION&descAlignY=58&descSize=13](https://capsule-render.vercel.app/api?type=waving\&color=0:081526,50:123B5D,100:00D4FF\&height=210\&section=header\&text=PRANALI%20NANDRE\&fontSize=44\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=35\&desc=FRONT-END%20VLSI%20%7C%20RTL%20DESIGN%20%7C%20FUNCTIONAL%20VERIFICATION\&descAlignY=58\&descSize=13)" width="100%"/>
 
-# PRANALI NANDRE
+# PRANALI JINGONDA NANDRE
 
 ### Electronics & Telecommunication Engineer
 
